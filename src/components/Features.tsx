@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, type Variants } from "framer-motion";
 import { Leaf, Zap, Globe } from "lucide-react";
 
 const features = [
@@ -34,7 +34,7 @@ const features = [
   },
 ];
 
-const CARD_VARIANTS = {
+const CARD_VARIANTS: Variants = {
   hidden: { opacity: 0, y: 40 },
   show: (i: number) => ({
     opacity: 1,
